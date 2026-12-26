@@ -27,13 +27,13 @@ c_t:"اتصل بنا وطلب عرض سعر",c_i:"صِفوا حاجتكم وسن
 Object.assign(T.en,{n_menu:"Menu",n_sol:"Services",n_qua:"Method",n_about:"Company",
 h_t:"Your call centre in Algiers, on your customers’ time",h_s:"PHÉNIX ABHEM SOLUTIONS sells, prospects, answers and follows up by phone for companies in France, Belgium, Switzerland, Canada and Algeria.",h_b1:"Request a quote",h_b2:"Join the team",
 z_t:"Your customers’ day, seen from Algiers",z_n:"The bars show office hours, 9 am to 6 pm in each country, on the Algiers clock. Your campaign hours are agreed with you.",z_fr:"France, Belgium, Switzerland",z_dz:"Algeria",z_ca:"Canada (Montreal)",z_ici:"It is {h} in Algiers",z_ou:"offices open",z_fe:"offices closed",
-k_t:"They trust us",k_p:"We work directly with Canal+ Business and Rogers.",g_v:"Sell",g_s:"Answer",g_g:"Manage",
+k_t:"Our references",k_2:"Campaigns carried out for Papernest, with Orange and Free offers.",k_p:"We work directly with Canal+ Business and Rogers.",g_v:"Sell",g_s:"Answer",g_g:"Manage",
 b_wa:"Send by WhatsApp",b_ma:"Send by email",adr:"El Qods, Algiers, Algeria",
 r_cv:"Your app opens with the application already written. Attach your CV, then send it.",c_note:"Your app opens with the request already written: just send it.",er:"Fill in: "});
 Object.assign(T.ar,{n_menu:"القائمة",n_sol:"خدماتنا",n_qua:"منهجيتنا",n_about:"الشركة",
 h_t:"مركز اتصالكم في الجزائر العاصمة، بتوقيت عملائكم",h_s:"فينيكس أبهيم سوليوشنز تبيع وتستكشف وتجيب وتتابع عبر الهاتف لصالح الشركات في فرنسا وبلجيكا وسويسرا وكندا والجزائر.",h_b1:"طلب عرض سعر",h_b2:"انضم إلى الفريق",
 z_t:"يوم عملائكم كما نراه من الجزائر العاصمة",z_n:"تبيّن الأشرطة ساعات العمل من 9 صباحًا إلى 6 مساءً في كل بلد، حسب توقيت الجزائر. تُحدَّد مواعيد حملتكم معكم.",z_fr:"فرنسا، بلجيكا، سويسرا",z_dz:"الجزائر",z_ca:"كندا (مونتريال)",z_ici:"الساعة الآن {h} في الجزائر العاصمة",z_ou:"المكاتب مفتوحة",z_fe:"المكاتب مغلقة",
-k_t:"يثقون بنا",k_p:"نعمل مباشرة مع Canal+ Business وRogers.",g_v:"البيع",g_s:"الرد",g_g:"التسيير",
+k_t:"مراجعنا",k_2:"حملات أنجزناها لصالح Papernest، مع عروض Orange وFree.",k_p:"نعمل مباشرة مع Canal+ Business وRogers.",g_v:"البيع",g_s:"الرد",g_g:"التسيير",
 b_wa:"إرسال عبر واتساب",b_ma:"إرسال بالبريد الإلكتروني",adr:"القدس، الجزائر العاصمة، الجزائر",
 r_cv:"سيفتح تطبيقكم والطلب مكتوب مسبقًا. أرفقوا سيرتكم الذاتية ثم أرسلوه.",c_note:"سيفتح تطبيقكم والطلب مكتوب مسبقًا: يكفي إرساله.",er:"يرجى ملء: "});
 

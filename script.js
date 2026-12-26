@@ -1,5 +1,5 @@
-var EMAIL="abib_abdelmalek@yahoo.fr";
-var T={};
+// PHÉNIX ABHEM SOLUTIONS : langues, heures des marchés, formulaires
+var EMAIL="abib_abdelmalek@yahoo.fr",WA="213556131092",T={fr:{z_fr:"France, Belgique, Suisse",z_dz:"Algérie",z_ca:"Canada (Montréal)",z_ici:"Il est {h} à Alger",z_ou:"bureaux ouverts",z_fe:"bureaux fermés",er:"À remplir : "}};
 T.en={n_home:"Home",n_about:"Our company",n_sol:"BPO solutions",n_sec:"Sectors",n_alg:"Why Algeria",n_qua:"Quality & performance",n_rec:"Careers",n_con:"Contact",
 h_t:"Outsource your customer relations, grow your business.",h_s:"PHÉNIX ABHEM SOLUTIONS is a BPO centre based in Algiers, serving companies in France, Belgium, Switzerland, Canada and Algeria.",h_b1:"I’m a company",h_b2:"I’m a candidate",
 p_e:"Companies",p_ed:"Outsource your telesales, customer service and debt collection.",p_eb:"Request a quote",p_c:"Candidates",p_cd:"Join our team of advisors in Algiers.",p_cb:"Apply",mk_t:"Our markets",mk:"France · Belgium · Switzerland · Canada · Algeria",
@@ -24,44 +24,61 @@ q_t:"الجودة والأداء",q_i:"منهجية واضحة تُحدد تفا
 r_t:"انضموا إلى فريقنا",r_i:"نبحث عن مستشارين ومسؤولي فرق. التكوين مضمون.",f_name:"الاسم واللقب",f_phone:"الهاتف",f_mail:"البريد الإلكتروني",f_city:"المدينة",f_job:"المنصب المطلوب",f_exp:"الخبرة",f_lang:"اللغات المتحدَّث بها",f_msg:"رسالتك",r_send:"إرسال طلبي",r_cv:"ستفتح رسالتك الإلكترونية والطلب جاهز. أرفقوا سيرتكم الذاتية.",
 o1:"مستشار بيع عبر الهاتف",o2:"مستشار خدمة العملاء",o3:"مكلف بحجز المواعيد",o4:"مشرف / رئيس فريق",e1:"مبتدئ",e2:"من 1 إلى 3 سنوات",e3:"أكثر من 3 سنوات",
 c_t:"اتصل بنا وطلب عرض سعر",c_i:"صِفوا حاجتكم وسنرد عليكم بسرعة.",c_addr:"العنوان",c_tel:"الهاتف",f_type:"نوع الطلب",ty1:"طلب عرض سعر",ty2:"استفسار عام",f_comp:"الشركة",f_country:"البلد",f_serv:"الخدمة المطلوبة",f_vol:"الحجم المقدَّر (أعوان أو ساعات)",c_send:"إرسال",c_note:"ستفتح رسالتك الإلكترونية والطلب جاهز: يكفي إرساله."};
+Object.assign(T.en,{n_menu:"Menu",n_sol:"Services",n_qua:"Method",n_about:"Company",
+h_t:"Your call centre in Algiers, on your customers’ time",h_s:"PHÉNIX ABHEM SOLUTIONS sells, prospects, answers and follows up by phone for companies in France, Belgium, Switzerland, Canada and Algeria.",h_b1:"Request a quote",h_b2:"Join the team",
+z_t:"Your customers’ day, seen from Algiers",z_n:"The bars show office hours, 9 am to 6 pm in each country, on the Algiers clock. Your campaign hours are agreed with you.",z_fr:"France, Belgium, Switzerland",z_dz:"Algeria",z_ca:"Canada (Montreal)",z_ici:"It is {h} in Algiers",z_ou:"offices open",z_fe:"offices closed",
+k_t:"They trust us",k_p:"We work directly with Canal+ Business and Rogers.",g_v:"Sell",g_s:"Answer",g_g:"Manage",
+b_wa:"Send by WhatsApp",b_ma:"Send by email",adr:"El Qods, Algiers, Algeria",
+r_cv:"Your app opens with the application already written. Attach your CV, then send it.",c_note:"Your app opens with the request already written: just send it.",er:"Fill in: "});
+Object.assign(T.ar,{n_menu:"القائمة",n_sol:"خدماتنا",n_qua:"منهجيتنا",n_about:"الشركة",
+h_t:"مركز اتصالكم في الجزائر العاصمة، بتوقيت عملائكم",h_s:"فينيكس أبهيم سوليوشنز تبيع وتستكشف وتجيب وتتابع عبر الهاتف لصالح الشركات في فرنسا وبلجيكا وسويسرا وكندا والجزائر.",h_b1:"طلب عرض سعر",h_b2:"انضم إلى الفريق",
+z_t:"يوم عملائكم كما نراه من الجزائر العاصمة",z_n:"تبيّن الأشرطة ساعات العمل من 9 صباحًا إلى 6 مساءً في كل بلد، حسب توقيت الجزائر. تُحدَّد مواعيد حملتكم معكم.",z_fr:"فرنسا، بلجيكا، سويسرا",z_dz:"الجزائر",z_ca:"كندا (مونتريال)",z_ici:"الساعة الآن {h} في الجزائر العاصمة",z_ou:"المكاتب مفتوحة",z_fe:"المكاتب مغلقة",
+k_t:"يثقون بنا",k_p:"نعمل مباشرة مع Canal+ Business وRogers.",g_v:"البيع",g_s:"الرد",g_g:"التسيير",
+b_wa:"إرسال عبر واتساب",b_ma:"إرسال بالبريد الإلكتروني",adr:"القدس، الجزائر العاصمة، الجزائر",
+r_cv:"سيفتح تطبيقكم والطلب مكتوب مسبقًا. أرفقوا سيرتكم الذاتية ثم أرسلوه.",c_note:"سيفتح تطبيقكم والطلب مكتوب مسبقًا: يكفي إرساله.",er:"يرجى ملء: "});
 
-var els=[].slice.call(document.querySelectorAll("[data-i]"));
-els.forEach(function(e){e.setAttribute("data-fr",e.textContent)});
-
-function setLang(l){
-  els.forEach(function(e){var k=e.getAttribute("data-i");e.textContent=(l!=="fr"&&T[l]&&T[l][k])?T[l][k]:e.getAttribute("data-fr")});
-  document.documentElement.lang=l;
-  document.documentElement.dir=(l==="ar")?"rtl":"ltr";
-  [].forEach.call(document.querySelectorAll("[data-l]"),function(b){b.classList.toggle("on",b.dataset.l===l)});
-  try{localStorage.setItem("lang",l)}catch(e){}
+var $=function(i){return document.getElementById(i)},els=[].slice.call(document.querySelectorAll("[data-i]")),L="fr";
+els.forEach(function(e){T.fr[e.dataset.i]=e.textContent});
+function t(k){return (T[L]&&T[L][k])||T.fr[k]||""}
+function langue(l,garde){
+  L=T[l]?l:"fr";els.forEach(function(e){e.textContent=t(e.dataset.i)});
+  document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";$("langue").value=L;heures();
+  if(garde)try{localStorage.setItem("lang",L)}catch(e){}
 }
-[].forEach.call(document.querySelectorAll("[data-l]"),function(b){b.addEventListener("click",function(){setLang(b.dataset.l)})});
+$("langue").onchange=function(){langue(this.value,1)};
+$("menu").onclick=function(){this.setAttribute("aria-expanded",$("nav").classList.toggle("o"))};
+$("nav").onclick=function(e){if(e.target.closest("a")){this.classList.remove("o");$("menu").setAttribute("aria-expanded","false")}};
 
-function route(){
-  var id=location.hash.slice(1)||"home";
-  if(!document.getElementById(id))id="home";
-  [].forEach.call(document.querySelectorAll(".view"),function(v){v.classList.toggle("show",v.id===id)});
-  [].forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+id)});
-  document.getElementById("nav").classList.remove("open");
-  window.scrollTo(0,0);
+// Heures de bureau de chaque marché, placées sur l'horloge d'Alger (6 h à minuit)
+var M=[["z_fr","Europe/Paris",[0,6]],["z_dz","Africa/Algiers",[5,6]],["z_ca","America/Toronto",[0,6]]];
+function local(z){var p={};new Intl.DateTimeFormat("en-GB",{timeZone:z,weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+  return {h:(+p.hour%24)+ +p.minute/60,s:String(+p.hour%24).padStart(2,"0")+":"+p.minute,j:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday)}}
+function heures(){
+  var a=local("Africa/Algiers"),pos=function(h){return (h-6)/18*100};
+  $("ici").textContent=t("z_ici").replace("{h}",a.s);
+  $("lignes").innerHTML=M.map(function(m){
+    var o=local(m[1]),d=Math.round(a.h-o.h),ou;if(d>12)d-=24;if(d<-12)d+=24;
+    ou=o.h>=9&&o.h<18&&m[2].indexOf(o.j)<0;
+    return '<div class="li"><span><b>'+t(m[0])+'</b> <small class="'+(ou?"ou":"")+'"><bdi>'+o.s+'</bdi>, '+t(ou?"z_ou":"z_fe")+'</small></span><div class="pi '+(ou?"ou":"")+'"><i style="inset-inline-start:'+pos(9+d)+'%;width:50%"></i>'+(a.h>=6?'<u style="inset-inline-start:'+pos(a.h)+'%"></u>':"")+'</div></div>'}).join("")+
+    '<div class="li gg"><span></span><div class="pi gr">'+[6,9,12,15,18,21,24].map(function(h){return "<bdi>"+h+" h</bdi>"}).join("")+"</div></div>";
 }
-window.addEventListener("hashchange",route);
-document.getElementById("burger").addEventListener("click",function(){document.getElementById("nav").classList.toggle("open")});
+setInterval(heures,30000);
 
-[].forEach.call(document.querySelectorAll("form.mf"),function(f){
-  f.addEventListener("submit",function(ev){
+// Formulaires : ouvrent WhatsApp ou la messagerie avec le texte prêt
+[].forEach.call(document.querySelectorAll("form"),function(f){
+  f.onsubmit=function(ev){
     ev.preventDefault();
-    var lines=f.dataset.lines.split(",").map(function(n){
-      var inp=f.elements[n];if(!inp||!inp.value)return null;
-      var lab=inp.closest("label").querySelector("span").getAttribute("data-fr");
-      return lab+" : "+inp.value;
-    }).filter(Boolean);
-    var who=f.elements.name.value;
-    var a=document.createElement("a");
-    a.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(f.dataset.subject+" – "+who)+"&body="+encodeURIComponent(lines.join("\n"));
+    var er=f.querySelector(".er"),nom=function(c){return c.closest("label").querySelector("span").textContent},ch=[].slice.call(f.querySelectorAll("input,select,textarea")),
+        ko=ch.filter(function(c){return !c.checkValidity()});
+    er.hidden=!ko.length;if(ko.length){er.textContent=t("er")+ko.map(nom).join(", ");ko[0].focus();return}
+    var fr=function(c){return T.fr[c.closest("label").querySelector("span").dataset.i]},
+        x=ch.filter(function(c){return c.value.trim()}).map(function(c){return fr(c)+" : "+(c.tagName==="SELECT"?T.fr[c.selectedOptions[0].dataset.i]:c.value.trim())}).join("\n"),
+        s=f.dataset.sujet+" – "+f.elements.name.value.trim(),a=document.createElement("a");
+    if(ev.submitter&&ev.submitter.value==="wa"){a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(s+"\n\n"+x);a.target="_blank";a.rel="noopener"}
+    else a.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(x);
     document.body.appendChild(a);a.click();a.remove();
-  });
+  };
 });
 
-var saved="fr";try{saved=localStorage.getItem("lang")||"fr"}catch(e){}
-setLang(saved);route();
+var l0=new URLSearchParams(location.search).get("lang");if(!T[l0])try{l0=localStorage.getItem("lang")}catch(e){}
+langue(l0||"fr");

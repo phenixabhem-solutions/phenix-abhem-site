@@ -134,7 +134,7 @@ setInterval(heures,30000);
     var d={_subject:s,_template:"table",_honey:f.elements._honey.value};
     if(f.elements.mail.value.trim())d._replyto=f.elements.mail.value.trim();
     L1.forEach(function(l){d[l[0]]=l[1]});d["Langue du site"]={fr:"Français",en:"Anglais",ar:"Arabe"}[L];
-    var fini=function(){clearTimeout(stop);bo.disabled=false;bo.textContent=t("b_ma")},ac=new AbortController(),stop=setTimeout(function(){ac.abort()},20000);
+    var fini=function(){clearTimeout(stop);bo.disabled=false;bo.textContent=t("b_ma")},ac=new AbortController(),stop=setTimeout(function(){ac.abort()},/[?&]essai=1/.test(location.search)?90000:20000);
     bo.disabled=true;bo.textContent=t("en");
     fetch("https://formsubmit.co/ajax/"+EMAIL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d),signal:ac.signal})
       .then(function(r){return r.json()}).then(function(r){if(String(r.success)!=="true")throw Error(r.message||"refus");fini();f.reset();bi.textContent=t(f.dataset.sujet==="Candidature"?"ok_c":"ok_d");bi.hidden=false})

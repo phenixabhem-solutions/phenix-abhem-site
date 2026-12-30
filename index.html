@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#0A1633">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261226">
+<link rel="stylesheet" href="style.css?v=20261230">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PHÉNIX ABHEM SOLUTIONS","url":"https://phenixabhem-solutions.github.io/phenix-abhem-site/","logo":"https://phenixabhem-solutions.github.io/phenix-abhem-site/logo.png","description":"Centre d’appels et externalisation de la relation client à Alger.","telephone":"+213556131092","email":"abib_abdelmalek@yahoo.fr","address":{"@type":"PostalAddress","streetAddress":"El Qods","addressLocality":"Alger","addressCountry":"DZ"},"areaServed":["FR","BE","CH","CA","DZ"]}</script>
 </head>
 <body>
@@ -89,9 +89,10 @@
 <label><span data-i="f_exp">Expérience</span><select id="c-exp" name="exp"><option data-i="e1">Débutant</option><option data-i="e2">1 à 3 ans</option><option data-i="e3">Plus de 3 ans</option></select></label>
 <label class="pl"><span data-i="f_lang">Langues parlées</span><input id="c-lang" name="lang"></label>
 <label class="pl"><span data-i="f_msg">Votre message</span><textarea id="c-msg" name="msg"></textarea></label>
-<p class="er pl" role="alert" hidden></p>
-<div class="bs pl"><button class="b" value="wa" data-i="b_wa">Envoyer par WhatsApp</button><button class="b v" value="mail" data-i="b_ma">Envoyer par e-mail</button></div>
-<p class="no pl" data-i="r_cv">Votre application s’ouvre avec la candidature déjà rédigée. Joignez-y votre CV, puis envoyez.</p>
+<p class="ho" aria-hidden="true"><input name="_honey" tabindex="-1" autocomplete="off" aria-label="Ne pas remplir"></p>
+<p class="er pl" role="alert" hidden></p><p class="bi pl" role="status" hidden></p>
+<div class="bs pl"><button class="b" value="wa" data-i="b_wa">Envoyer par WhatsApp</button><button class="b v" value="mail" data-i="b_ma">Envoyer</button></div>
+<p class="no pl" data-i="r_cv">« Envoyer » nous transmet votre candidature par e-mail. Pour joindre votre CV, choisissez WhatsApp : le message est déjà écrit, il reste à ajouter le CV et à l’envoyer.</p>
 </form></div></section>
 
 <section id="contact"><div class="w de">
@@ -106,9 +107,10 @@
 <label><span data-i="f_vol">Volume estimé (agents ou heures)</span><input id="d-vol" name="vol"></label>
 <label class="pl"><span data-i="f_serv">Service souhaité</span><select id="d-serv" name="serv"><option data-i="s1">Télévente B2B et B2C</option><option data-i="s2">Téléprospection</option><option data-i="s3">Acquisition client</option><option data-i="s4">Qualification et prise de rendez-vous</option><option data-i="s5">Service client et SAV</option><option data-i="s6">Fidélisation</option><option data-i="s7">Recouvrement</option><option data-i="s8">Back-office</option></select></label>
 <label class="pl"><span data-i="f_msg">Votre message</span><textarea id="d-msg" name="msg"></textarea></label>
-<p class="er pl" role="alert" hidden></p>
-<div class="bs pl"><button class="b" value="mail" data-i="b_ma">Envoyer par e-mail</button><button class="b v" value="wa" data-i="b_wa">Envoyer par WhatsApp</button></div>
-<p class="no pl" data-i="c_note">Votre application s’ouvre avec la demande déjà rédigée : il ne reste qu’à l’envoyer.</p>
+<p class="ho" aria-hidden="true"><input name="_honey" tabindex="-1" autocomplete="off" aria-label="Ne pas remplir"></p>
+<p class="er pl" role="alert" hidden></p><p class="bi pl" role="status" hidden></p>
+<div class="bs pl"><button class="b" value="mail" data-i="b_ma">Envoyer</button><button class="b v" value="wa" data-i="b_wa">Envoyer par WhatsApp</button></div>
+<p class="no pl" data-i="c_note">« Envoyer » nous transmet votre demande par e-mail. WhatsApp s’ouvre avec le message déjà écrit : il reste à l’envoyer.</p>
 </form></div></section>
 </main>
 
@@ -119,6 +121,6 @@
 <div class="bas"><span>© 2026 PHÉNIX ABHEM SOLUTIONS</span><a href="mentions-legales.html" data-i="ml">Mentions légales et confidentialité</a></div>
 </div></footer>
 <a id="wa" href="https://wa.me/213556131092" target="_blank" rel="noopener">WhatsApp</a>
-<script src="script.js?v=20261226"></script>
+<script src="script.js?v=20261230"></script>
 </body>
 </html>

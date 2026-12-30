@@ -138,7 +138,7 @@ setInterval(heures,30000);
     bo.disabled=true;bo.textContent=t("en");
     fetch("https://formsubmit.co/ajax/"+EMAIL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d),signal:ac.signal})
       .then(function(r){return r.json()}).then(function(r){if(String(r.success)!=="true")throw Error(r.message||"refus");fini();f.reset();bi.textContent=t(f.dataset.sujet==="Candidature"?"ok_c":"ok_d");bi.hidden=false})
-      .catch(function(e){if(window.console)console.warn("Formulaire :",e.message);fini();er.textContent=t("ko");var m=document.createElement("a");m.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(x);m.textContent=t("km");er.appendChild(m);er.appendChild(document.createTextNode("."));er.hidden=false});
+      .catch(function(e){if(window.console)console.warn("Formulaire :",e.message);fini();er.textContent=t("ko");var m=document.createElement("a");m.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(x);m.textContent=t("km");er.appendChild(m);er.appendChild(document.createTextNode("."+(/[?&]essai=1/.test(location.search)?" ["+e.message+"]":"")));er.hidden=false});
   };
 });
 

@@ -1,5 +1,7 @@
 // PHÉNIX ABHEM SOLUTIONS : langues, heures des marchés, formulaires
-var EMAIL="abib_abdelmalek@yahoo.fr",WA="213556131092",T={fr:{z_fr:"France, Belgique, Suisse",z_dz:"Algérie",z_ca:"Canada (Montréal)",z_ici:"Il est {h} à Alger",z_ou:"bureaux ouverts",z_fe:"bureaux fermés",er:"À remplir : ",en:"Envoi en cours… jusqu’à 1 minute",ok_d:"Demande envoyée. Nous vous répondons rapidement.",ok_c:"Candidature envoyée. Pour ajouter votre CV, envoyez-le par WhatsApp.",ko:"Nous n’avons pas la confirmation de l’envoi. Pour être sûr, utilisez WhatsApp ou ",km:"écrivez-nous par e-mail"}};
+var EMAIL="abib_abdelmalek@yahoo.fr",WA="213556131092",
+  // Clé publique : elle permet seulement de déposer une demande, pas de lire quoi que ce soit.
+  DEPOT={url:"https://ssgedhxcsoxenbeuexzr.supabase.co/rest/v1/rpc/site_demande",cle:"sb_publishable_JOA7l5ZunaRnp9V2-V7gsw_4MAjXjsE"},T={fr:{z_fr:"France, Belgique, Suisse",z_dz:"Algérie",z_ca:"Canada (Montréal)",z_ici:"Il est {h} à Alger",z_ou:"bureaux ouverts",z_fe:"bureaux fermés",er:"À remplir : ",en:"Envoi en cours…",ok_d:"Demande envoyée. Nous vous répondons rapidement.",ok_c:"Candidature envoyée. Pour ajouter votre CV, envoyez-le par WhatsApp.",ko:"Nous n’avons pas la confirmation de l’envoi. Pour être sûr, utilisez WhatsApp ou ",km:"écrivez-nous par e-mail"}};
 T.en={n_about:"Our company",n_sol:"BPO solutions",n_qua:"Quality & performance",n_rec:"Careers",n_con:"Contact",
 h_s:"PHÉNIX ABHEM SOLUTIONS is a BPO centre based in Algiers, serving companies in France, Belgium, Switzerland, Canada and Algeria.",h_b1:"I’m a company",h_b2:"I’m a candidate",
 a_t:"Our company",a_1:"PHÉNIX ABHEM SOLUTIONS specialises in BPO outsourcing and customer relations, based in El Qods, Algiers.",a_3:"Experience built us. The future brings us together.",
@@ -27,7 +29,7 @@ h_t:"Your call centre in Algiers, working your customers’ hours",h_s:"PHÉNIX 
 z_t:"Your customers’ day, seen from Algiers",z_n:"The bars show office hours, 9 am to 6 pm in each country, in Algiers time. Your campaign hours are agreed with you.",z_fr:"France, Belgium, Switzerland",z_dz:"Algeria",z_ca:"Canada (Montreal)",z_ici:"It is {h} in Algiers",z_ou:"offices open",z_fe:"offices closed",
 k_t:"Our references",k_2:"Campaigns carried out for Papernest, with Orange and Free offers.",k_p:"We work directly with Canal+ Business and Rogers.",g_v:"Sell",g_s:"Answer",g_g:"Manage",
 b_wa:"Send via WhatsApp",b_ma:"Send",adr:"El Qods, Algiers, Algeria",
-r_cv:"“Send” emails us your application. To attach your CV, choose WhatsApp: the message is already written, just add the CV and send it.",c_note:"“Send” emails us your request. WhatsApp opens with the message already written: just send it.",er:"Fill in: ",en:"Sending… up to 1 minute",ok_d:"Request sent. We will reply quickly.",ok_c:"Application sent. To add your CV, send it on WhatsApp.",ko:"We could not confirm that your message was sent. To be sure, use WhatsApp or ",km:"send us an email",
+r_cv:"“Send” gives us your application directly. To attach your CV, choose WhatsApp: the message is already written, just add the CV and send it.",c_note:"“Send” gives us your request directly. WhatsApp opens with the message already written: just send it.",er:"Fill in: ",en:"Sending…",ok_d:"Request sent. We will reply quickly.",ok_c:"Application sent. To add your CV, send it on WhatsApp.",ko:"We could not confirm that your message was sent. To be sure, use WhatsApp or ",km:"send us an email",
 ttl:"Call centre in Algiers | PHÉNIX ABHEM SOLUTIONS",
 gd1:"French-speaking advisors to talk with your customers.",
 gd4:"Good value for money compared with European markets.",
@@ -59,7 +61,7 @@ h_t:"مركز اتصالكم في الجزائر العاصمة، بتوقيت �
 z_t:"يوم عملائكم كما نراه من الجزائر العاصمة",z_n:"تبيّن الأشرطة ساعات العمل من 9 صباحًا إلى 6 مساءً في كل بلد، حسب توقيت الجزائر. تُحدَّد مواعيد حملتكم معكم.",z_fr:"فرنسا، بلجيكا، سويسرا",z_dz:"الجزائر",z_ca:"كندا (مونتريال)",z_ici:"الساعة الآن {h} في الجزائر العاصمة",z_ou:"المكاتب مفتوحة",z_fe:"المكاتب مغلقة",
 k_t:"عملاؤنا وحملاتنا",k_2:"حملات أنجزناها لصالح Papernest، مع عروض Orange وFree.",k_p:"نعمل مباشرة مع Canal+ Business وRogers.",g_v:"البيع",g_s:"الرد",g_g:"التسيير",
 b_wa:"إرسال عبر واتساب",b_ma:"إرسال",adr:"حي القدس، الجزائر العاصمة، الجزائر",
-r_cv:"زر «إرسال» يوصل إلينا طلبكم عبر البريد الإلكتروني. لإرفاق السيرة الذاتية اختاروا واتساب: الرسالة مكتوبة مسبقًا، أضيفوا السيرة الذاتية ثم أرسلوها.",c_note:"زر «إرسال» يوصل إلينا طلبكم عبر البريد الإلكتروني. يفتح واتساب والرسالة مكتوبة مسبقًا: يكفي إرسالها.",er:"يرجى ملء: ",en:"جارٍ الإرسال… قد يستغرق دقيقة",ok_d:"تم إرسال طلبكم. سنرد عليكم قريبًا.",ok_c:"تم إرسال طلب التوظيف. لإضافة السيرة الذاتية أرسلوها عبر واتساب.",ko:"لم نتمكن من تأكيد الإرسال. للتأكد، استعملوا واتساب أو ",km:"راسلونا عبر البريد الإلكتروني",
+r_cv:"زر «إرسال» يوصل إلينا طلبكم مباشرة. لإرفاق السيرة الذاتية اختاروا واتساب: الرسالة مكتوبة مسبقًا، أضيفوا السيرة الذاتية ثم أرسلوها.",c_note:"زر «إرسال» يوصل إلينا طلبكم مباشرة. يفتح واتساب والرسالة مكتوبة مسبقًا: يكفي إرسالها.",er:"يرجى ملء: ",en:"جارٍ الإرسال…",ok_d:"تم إرسال طلبكم. سنرد عليكم قريبًا.",ok_c:"تم إرسال طلب التوظيف. لإضافة السيرة الذاتية أرسلوها عبر واتساب.",ko:"لم نتمكن من تأكيد الإرسال. للتأكد، استعملوا واتساب أو ",km:"راسلونا عبر البريد الإلكتروني",
 ttl:"مركز اتصال في الجزائر العاصمة | PHÉNIX ABHEM SOLUTIONS",
 n_con:"اتصلوا بنا",
 a_1:"فينيكس أبهيم سوليوشنز شركة متخصصة في الاستعانة بمصادر خارجية (BPO) وعلاقات العملاء، مقرها في حي القدس بالجزائر العاصمة.",
@@ -119,7 +121,7 @@ function heures(){
 }
 setInterval(heures,30000);
 
-// Formulaires : « Envoyer » passe par FormSubmit, qui nous transmet la demande par e-mail. WhatsApp s'ouvre avec le texte prêt.
+// Formulaires : « Envoyer » dépose la demande dans notre outil de gestion. WhatsApp s'ouvre avec le texte prêt.
 [].forEach.call(document.querySelectorAll("form"),function(f){
   f.onsubmit=function(ev){
     ev.preventDefault();
@@ -131,13 +133,12 @@ setInterval(heures,30000);
         x=L1.map(function(l){return l[0]+" : "+l[1]}).join("\n"),
         s=f.dataset.sujet+" – "+f.elements.name.value.trim();
     if(wa){var a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(s+"\n\n"+x);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();return}
-    var d={_subject:s,_template:"table",_url:"https://phenixabhem-solutions.github.io/phenix-abhem-site/",_honey:f.elements._honey.value};
-    if(f.elements.mail.value.trim())d._replyto=f.elements.mail.value.trim();
-    L1.forEach(function(l){d[l[0]]=l[1]});d["Langue du site"]={fr:"Français",en:"Anglais",ar:"Arabe"}[L];
-    var fini=function(){clearTimeout(stop);bo.disabled=false;bo.textContent=t("b_ma")},ac=new AbortController(),stop=setTimeout(function(){ac.abort()},60000);
+    var g=function(n){var c=f.elements[n];return c?(c.tagName==="SELECT"?T.fr[c.selectedOptions[0].dataset.i]:c.value.trim()):""},
+        d={type:f.dataset.sujet,nom:g("name"),ent:g("comp"),tel:g("phone"),mail:g("mail"),lieu:g("country")||g("city"),objet:g("serv")||g("job"),volume:g("vol"),exp:g("exp"),langues:g("lang"),msg:g("msg"),langue:{fr:"Français",en:"Anglais",ar:"Arabe"}[L],piege:g("_honey")};
+    var fini=function(){clearTimeout(stop);bo.disabled=false;bo.textContent=t("b_ma")},ac=new AbortController(),stop=setTimeout(function(){ac.abort()},20000);
     bo.disabled=true;bo.textContent=t("en");
-    fetch("https://formsubmit.co/ajax/"+EMAIL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d),signal:ac.signal})
-      .then(function(r){return r.json()}).then(function(r){if(String(r.success)!=="true")throw Error(r.message||"refus");fini();f.reset();bi.textContent=t(f.dataset.sujet==="Candidature"?"ok_c":"ok_d");bi.hidden=false})
+    fetch(DEPOT.url,{method:"POST",headers:{"Content-Type":"application/json",apikey:DEPOT.cle},body:JSON.stringify({p:d}),signal:ac.signal})
+      .then(function(r){return r.json()}).then(function(r){if(!r||r.recu!==true)throw Error(r&&r.message||"refus");fini();f.reset();bi.textContent=t(f.dataset.sujet==="Candidature"?"ok_c":"ok_d");bi.hidden=false})
       .catch(function(e){if(window.console)console.warn("Formulaire :",e.message);fini();er.textContent=t("ko");var m=document.createElement("a");m.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(x);m.textContent=t("km");er.appendChild(m);er.appendChild(document.createTextNode("."));er.hidden=false});
   };
 });
